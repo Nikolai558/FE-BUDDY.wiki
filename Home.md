@@ -1,2 +1,6 @@
 # **NEWS**
-No news to report at this time!
+## 25JUL2022
+* New releases and support will stop beginning 10AUG2022 for a few months, as the primary developer (Nikolas Boling) will be attending the FAA Academy to pursue his career as an Air Traffic Controller. We wish him the best of luck!
+  * Please continue to file bug reports, as Nikolas intends to pick development back up as soon as he can after settling into his facility.
+## 24JUL2022
+* We are working on a way to convert your .KML (GoogleEarth) back to .SCT2!
