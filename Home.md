@@ -1,6 +1,24 @@
 # **MANUAL**
 ## ABOUT
-* Feature in development: 
+**FE-BUDDY**
+
+_"A Virtual Air Traffic Control Facility Engineer’s Emotional Support Program"_
+
+FE-Buddy (FEB) assists Virtual ARTCC Facility Engineers with their daily tasks such as converts:
+* The FAA National Airspace System Resource (NASR) Data to formats that may be used by Virtual RADAR Clients on the VATSIM network for free up to 28 days prior to an AIRAC effective date.
+* FAA FOIA RADAR Video Map .DAT files into .SCT2 files
+* .SCT2 files into .DXF files, and vice versa.
+
+## CREDITS
+* Nikolas Boling - Primary Developer/Programmer
+* Kyle Sanders - Concept Design; Original Author
+* John Lewis - Icon/Logo Design
+* Chris James - Program Name
+* Cian Ormond - dotNET 6 Conversion Assistance
+* Caelan Sayler - dotNET 6 Conversion Assistance / Clowd.Squirrel Development
+* Ian Drake - FAA FOIA RVM Conversion source code reference
+
+
 
 ***
 
