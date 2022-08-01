@@ -4,10 +4,14 @@
 
 _"A Virtual Air Traffic Control Facility Engineer’s Emotional Support Program"_
 
-FE-Buddy (FEB) assists Virtual ARTCC Facility Engineers with their daily tasks such as converts:
-* The FAA National Airspace System Resource (NASR) Data to formats that may be used by Virtual RADAR Clients on the VATSIM network for free up to 28 days prior to an AIRAC effective date.
-* FAA FOIA RADAR Video Map .DAT files into .SCT2 files
+FE-Buddy (FEB) assists Virtual ARTCC Facility Engineers with with tasks such as converting:
+
+* FAA National Airspace System Resource (NASR) Data to formats that may be used by Virtual RADAR Clients on the VATSIM network for free up to 28 days prior to an AIRAC effective date.
+* FAA FOIA RADAR Video Map .DAT files into .SCT2 files.
 * .SCT2 files into .DXF files, and vice versa.
+* .SCT2 files into KML (GoogleEarth) files.
+* 3-Letter Identifiers/Telephony Data from the FAA 7340.2 HTML document into helpful alias commands.
+* d-TPP Metafile data into a list of publication changes per ARTCC, along with creating other helpful resources.
 
 ## CREDITS
 * Nikolas Boling - Primary Developer/Programmer
