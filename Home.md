@@ -1,4 +1,4 @@
-# **MANUAL**
+# **MANUAL _(work in progress)_**
 ## ABOUT
 **FE-BUDDY**
 
