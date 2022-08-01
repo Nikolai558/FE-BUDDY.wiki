@@ -1,3 +1,9 @@
+# **MANUAL**
+## ABOUT
+* Feature in development: 
+
+***
+
 # **NEWS**
 ## 25JUL2022
 * Feature in development: Convert your .KML (GoogleEarth) back to .SCT2
