@@ -13,6 +13,21 @@ FE-Buddy (FEB) assists Virtual ARTCC Facility Engineers with with tasks such as 
 * 3-Letter Identifiers/Telephony Data from the FAA 7340.2 HTML document into helpful alias commands.
 * d-TPP Metafile data into a list of publication changes per ARTCC, along with creating other helpful resources.
 
+## GET AIRAC DATA
+
+FEB will download, parse, and format FAA AIRACA data for FE's to use in their monthly updates.
+### NASR DATA
+
+In order to create the appropriate radar client facility files, the program will retrieve the following .txt files from the FAA NASR Page, parse, and export it:
+* Airports and Other Landing Facilities (APT)
+* ARTCC Boundary Descriptions (ARB)
+* ATS Non-Regulatory Airways (ATS)
+* Navigation Aids (NAV)
+* Regulatory Airways (AWY)
+* Standard Terminal Arrival / Standard Instrument Departure (Complete Set) (STARDP)
+* Weather Reporting Locations (WXL)
+* Now utilizes a [different source](https://w1.weather.gov/xml/current_obs/index.xml) than NASR  that is more directly aligned with VATSIM needs.
+
 ## CREDITS
 * Nikolas Boling - Primary Developer/Programmer
 * Kyle Sanders - Concept Design; Original Author
