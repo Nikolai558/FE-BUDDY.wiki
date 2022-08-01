@@ -43,6 +43,23 @@ This file may serve useful to the developers in the case of program issues. Plea
 ##### AWY_ALIAS.txt
 ![image](https://user-images.githubusercontent.com/63331106/182260896-03ad4359-71df-44d3-9e89-8bc0dbd4d4fa.png)
 
+##### IAP_Fixes_Alias.txt
+![image](https://user-images.githubusercontent.com/63331106/182261235-86c82bcb-8580-4212-bb33-e61579d9479d.png)
+
+#### In-Scope Reference (ISR)
+The vZLC ARTCC In-Scope Reference (ISR) system was based off of a system that PilotEdge uses that was further expanded by Kyle Sanders in 2016.The goal behind ISR is allowing a controller to get as much data as possible about any particular aspect of the airspace without having to leave the “Scope” to get the data.
+
+The ISR utilizes the common Virtual RADAR Client Alias technology to send a predefined “message” to position that doesn’t exist such as “FAA_ISR” and the message sent would be seen in the senders comms panel for reference.
+
+
+
+
+
+
+
+
+
+
 ## CREDITS
 * Nikolas Boling - Primary Developer/Programmer
 * Kyle Sanders - Concept Design; Original Author
